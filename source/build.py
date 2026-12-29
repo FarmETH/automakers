@@ -44,7 +44,7 @@ header{{position:relative;background:var(--y);overflow:hidden}}
 .hero{{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:min(820px,92vh)}}
 .lead{{position:relative;z-index:2;padding:5vh 0 60px 4vw;align-self:center}}h1{{font-size:clamp(46px,5.6vw,96px)}}.lead>p{{font-size:clamp(18px,1.4vw,22px);max-width:34ch;margin-top:22px}}
 .lead .hand{{font-size:clamp(34px,3vw,48px);margin-top:30px;max-width:11em}}
-.map{{position:absolute;right:0;top:-76px;height:calc(100% + 76px);width:58vw}}.map{{-webkit-mask:linear-gradient(90deg,transparent,#000 16%);mask:linear-gradient(90deg,transparent,#000 16%)}}.map>svg{{width:100%;height:100%}}
+.map{{position:absolute;right:0;top:-76px;height:calc(100% + 76px);width:58vw}}.map{{-webkit-mask:linear-gradient(90deg,transparent,#000 7%);mask:linear-gradient(90deg,transparent,#000 7%)}}.map>svg{{width:100%;height:100%}}
 .map text,.where text{{font:900 24px Overpass,Arial,sans-serif;fill:#fff;text-anchor:middle;pointer-events:none}}.where text{{font-size:42px}}
 .p{{fill:var(--r);transition:r .2s}}.map a:hover .p,.map a:focus-visible .p{{r:29px}}
 .route{{fill:none;stroke:var(--r);stroke-width:5;stroke-dasharray:2 14;stroke-linecap:round}}
